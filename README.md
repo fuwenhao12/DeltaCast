@@ -18,7 +18,7 @@ DeltaCast keeps a global backbone (Pangu-Weather or AIFS-Single) frozen and lear
 
 ## Environment
 
-Python 3.12 with `pip install -r requirements.txt`. System tools `curl` and the `eccodes` library are also required. Weight and data paths follow the placeholders used in the scripts: data under `/data/deltacast/`, model weights under `/data/models/pangu/` and `/data/models/aifs/`, and checkpoints or runtime slot lists under `/root/deltacast/`. Edit the path constants at the top of each script to match the local environment. Training scripts are designed for a single 40 GB GPU; residual-head training keeps its training pairs in GPU memory (about 18 GB).
+Python 3.12 with `pip install -r requirements.txt`. System tools `curl` and the `eccodes` library are also required. Weight and data paths follow the placeholders used in the scripts: data under `/data/deltacast/`, model weights under `/data/models/pangu/` and `/data/models/aifs/`, and checkpoints or runtime slot lists under `/root/deltacast/`. Edit the path constants at the top of each script to match the local environment. Training scripts are designed for a single 40 GB GPU; residual-head training peaks at 1.3 GB of GPU memory.
 
 ## Data and weights
 
