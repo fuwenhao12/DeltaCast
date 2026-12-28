@@ -1,0 +1,1900 @@
+{
+ "name": "AIFS 2020 full_year_2020 chronological split",
+ "timezone": "UTC",
+ "datetime_format": "ISO 8601, YYYY-MM-DDTHH:MM:SSZ",
+ "tag_format": "YYYYMMDDHH or YYYYMMDD_HH in UTC (date and initialization hour)",
+ "init_time": "forecast initialization time (the valid time of the initial analysis frame)",
+ "protocol": "train = 2020-01-01..2020-06-30 and 2020-09-01..2020-10-31; val = 2020-11; test = 2020-12",
+ "counts": {
+  "train": 251,
+  "train_complete_forecast": 233,
+  "train_incomplete_forecast": 18,
+  "val": 83,
+  "test": 60
+ },
+ "ranges": {
+  "train": {
+   "first": "2020-01-04T00:00:00Z",
+   "last": "2020-10-31T06:00:00Z"
+  },
+  "val": {
+   "first": "2020-11-04T06:00:00Z",
+   "last": "2020-11-30T18:00:00Z"
+  },
+  "test": {
+   "first": "2020-12-01T06:00:00Z",
+   "last": "2020-12-29T12:00:00Z"
+  }
+ },
+ "complete_forecast_meaning": "AIFS rollout (12 leads x 6 channels) available for the training slot in the original training run",
+ "incomplete_forecast_tags": [
+  "20200214_00",
+  "20200216_00",
+  "20200218_00",
+  "20200220_00",
+  "20200222_00",
+  "20200224_00",
+  "20200226_00",
+  "20200228_00",
+  "20200318_00",
+  "20200320_00",
+  "20200322_00",
+  "20200324_00",
+  "20200326_00",
+  "20200328_00",
+  "20200330_00",
+  "20200622_00",
+  "20200624_00",
+  "20200630_00"
+ ],
+ "train": [
+  {
+   "tag": "20200104_00",
+   "init_utc": "2020-01-04T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200120_00",
+   "init_utc": "2020-01-20T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200122_00",
+   "init_utc": "2020-01-22T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200124_00",
+   "init_utc": "2020-01-24T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200202_00",
+   "init_utc": "2020-02-02T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200204_00",
+   "init_utc": "2020-02-04T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200206_00",
+   "init_utc": "2020-02-06T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200208_00",
+   "init_utc": "2020-02-08T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200210_00",
+   "init_utc": "2020-02-10T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200212_00",
+   "init_utc": "2020-02-12T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200214_00",
+   "init_utc": "2020-02-14T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200216_00",
+   "init_utc": "2020-02-16T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200218_00",
+   "init_utc": "2020-02-18T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200220_00",
+   "init_utc": "2020-02-20T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200222_00",
+   "init_utc": "2020-02-22T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200224_00",
+   "init_utc": "2020-02-24T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200226_00",
+   "init_utc": "2020-02-26T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200228_00",
+   "init_utc": "2020-02-28T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200302_00",
+   "init_utc": "2020-03-02T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200308_00",
+   "init_utc": "2020-03-08T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200310_00",
+   "init_utc": "2020-03-10T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200312_00",
+   "init_utc": "2020-03-12T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200314_00",
+   "init_utc": "2020-03-14T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200316_00",
+   "init_utc": "2020-03-16T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200318_00",
+   "init_utc": "2020-03-18T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200320_00",
+   "init_utc": "2020-03-20T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200322_00",
+   "init_utc": "2020-03-22T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200324_00",
+   "init_utc": "2020-03-24T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200326_00",
+   "init_utc": "2020-03-26T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200328_00",
+   "init_utc": "2020-03-28T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200330_00",
+   "init_utc": "2020-03-30T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200402_00",
+   "init_utc": "2020-04-02T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200404_00",
+   "init_utc": "2020-04-04T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200420_00",
+   "init_utc": "2020-04-20T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200422_00",
+   "init_utc": "2020-04-22T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200424_00",
+   "init_utc": "2020-04-24T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200508_00",
+   "init_utc": "2020-05-08T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200510_00",
+   "init_utc": "2020-05-10T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200512_00",
+   "init_utc": "2020-05-12T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200514_00",
+   "init_utc": "2020-05-14T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200516_00",
+   "init_utc": "2020-05-16T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200518_00",
+   "init_utc": "2020-05-18T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200524_00",
+   "init_utc": "2020-05-24T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200622_00",
+   "init_utc": "2020-06-22T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200624_00",
+   "init_utc": "2020-06-24T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200630_00",
+   "init_utc": "2020-06-30T00:00:00Z",
+   "complete_forecast": false
+  },
+  {
+   "tag": "20200901_06",
+   "init_utc": "2020-09-01T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200901_12",
+   "init_utc": "2020-09-01T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200901_18",
+   "init_utc": "2020-09-01T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200902_00",
+   "init_utc": "2020-09-02T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200902_06",
+   "init_utc": "2020-09-02T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200902_12",
+   "init_utc": "2020-09-02T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200902_18",
+   "init_utc": "2020-09-02T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200903_00",
+   "init_utc": "2020-09-03T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200903_06",
+   "init_utc": "2020-09-03T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200903_12",
+   "init_utc": "2020-09-03T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200903_18",
+   "init_utc": "2020-09-03T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200904_00",
+   "init_utc": "2020-09-04T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200904_06",
+   "init_utc": "2020-09-04T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200904_12",
+   "init_utc": "2020-09-04T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200904_18",
+   "init_utc": "2020-09-04T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200905_00",
+   "init_utc": "2020-09-05T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200905_06",
+   "init_utc": "2020-09-05T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200905_12",
+   "init_utc": "2020-09-05T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200905_18",
+   "init_utc": "2020-09-05T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200906_00",
+   "init_utc": "2020-09-06T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200906_06",
+   "init_utc": "2020-09-06T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200906_12",
+   "init_utc": "2020-09-06T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200906_18",
+   "init_utc": "2020-09-06T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200907_00",
+   "init_utc": "2020-09-07T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200907_06",
+   "init_utc": "2020-09-07T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200907_12",
+   "init_utc": "2020-09-07T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200907_18",
+   "init_utc": "2020-09-07T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200908_00",
+   "init_utc": "2020-09-08T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200908_06",
+   "init_utc": "2020-09-08T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200908_12",
+   "init_utc": "2020-09-08T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200908_18",
+   "init_utc": "2020-09-08T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200909_00",
+   "init_utc": "2020-09-09T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200909_06",
+   "init_utc": "2020-09-09T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200909_12",
+   "init_utc": "2020-09-09T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200909_18",
+   "init_utc": "2020-09-09T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200910_00",
+   "init_utc": "2020-09-10T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200910_06",
+   "init_utc": "2020-09-10T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200910_12",
+   "init_utc": "2020-09-10T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200910_18",
+   "init_utc": "2020-09-10T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200911_00",
+   "init_utc": "2020-09-11T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200911_06",
+   "init_utc": "2020-09-11T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200911_12",
+   "init_utc": "2020-09-11T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200911_18",
+   "init_utc": "2020-09-11T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200912_00",
+   "init_utc": "2020-09-12T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200912_06",
+   "init_utc": "2020-09-12T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200912_12",
+   "init_utc": "2020-09-12T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200912_18",
+   "init_utc": "2020-09-12T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200913_00",
+   "init_utc": "2020-09-13T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200913_06",
+   "init_utc": "2020-09-13T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200913_12",
+   "init_utc": "2020-09-13T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200913_18",
+   "init_utc": "2020-09-13T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200914_00",
+   "init_utc": "2020-09-14T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200914_06",
+   "init_utc": "2020-09-14T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200914_12",
+   "init_utc": "2020-09-14T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200914_18",
+   "init_utc": "2020-09-14T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200915_00",
+   "init_utc": "2020-09-15T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200915_06",
+   "init_utc": "2020-09-15T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200915_12",
+   "init_utc": "2020-09-15T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200915_18",
+   "init_utc": "2020-09-15T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200916_00",
+   "init_utc": "2020-09-16T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200916_06",
+   "init_utc": "2020-09-16T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200916_12",
+   "init_utc": "2020-09-16T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200916_18",
+   "init_utc": "2020-09-16T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200917_00",
+   "init_utc": "2020-09-17T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200917_06",
+   "init_utc": "2020-09-17T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200917_12",
+   "init_utc": "2020-09-17T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200917_18",
+   "init_utc": "2020-09-17T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200918_00",
+   "init_utc": "2020-09-18T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200918_06",
+   "init_utc": "2020-09-18T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200918_12",
+   "init_utc": "2020-09-18T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200918_18",
+   "init_utc": "2020-09-18T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200919_00",
+   "init_utc": "2020-09-19T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200919_06",
+   "init_utc": "2020-09-19T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200919_12",
+   "init_utc": "2020-09-19T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200919_18",
+   "init_utc": "2020-09-19T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200920_00",
+   "init_utc": "2020-09-20T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200920_06",
+   "init_utc": "2020-09-20T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200920_12",
+   "init_utc": "2020-09-20T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200920_18",
+   "init_utc": "2020-09-20T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200921_00",
+   "init_utc": "2020-09-21T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200921_06",
+   "init_utc": "2020-09-21T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200921_12",
+   "init_utc": "2020-09-21T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200921_18",
+   "init_utc": "2020-09-21T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200922_00",
+   "init_utc": "2020-09-22T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200922_06",
+   "init_utc": "2020-09-22T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200922_12",
+   "init_utc": "2020-09-22T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200922_18",
+   "init_utc": "2020-09-22T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200923_00",
+   "init_utc": "2020-09-23T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200923_06",
+   "init_utc": "2020-09-23T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200927_06",
+   "init_utc": "2020-09-27T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200927_12",
+   "init_utc": "2020-09-27T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200927_18",
+   "init_utc": "2020-09-27T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200928_00",
+   "init_utc": "2020-09-28T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200928_06",
+   "init_utc": "2020-09-28T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200928_12",
+   "init_utc": "2020-09-28T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200928_18",
+   "init_utc": "2020-09-28T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200929_00",
+   "init_utc": "2020-09-29T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200929_06",
+   "init_utc": "2020-09-29T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200929_12",
+   "init_utc": "2020-09-29T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200929_18",
+   "init_utc": "2020-09-29T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200930_00",
+   "init_utc": "2020-09-30T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200930_06",
+   "init_utc": "2020-09-30T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200930_12",
+   "init_utc": "2020-09-30T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20200930_18",
+   "init_utc": "2020-09-30T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201001_00",
+   "init_utc": "2020-10-01T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201001_06",
+   "init_utc": "2020-10-01T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201001_12",
+   "init_utc": "2020-10-01T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201001_18",
+   "init_utc": "2020-10-01T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201002_00",
+   "init_utc": "2020-10-02T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201002_06",
+   "init_utc": "2020-10-02T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201002_12",
+   "init_utc": "2020-10-02T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201002_18",
+   "init_utc": "2020-10-02T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201003_00",
+   "init_utc": "2020-10-03T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201003_06",
+   "init_utc": "2020-10-03T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201003_12",
+   "init_utc": "2020-10-03T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201004_06",
+   "init_utc": "2020-10-04T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201004_12",
+   "init_utc": "2020-10-04T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201004_18",
+   "init_utc": "2020-10-04T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201005_00",
+   "init_utc": "2020-10-05T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201005_06",
+   "init_utc": "2020-10-05T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201005_12",
+   "init_utc": "2020-10-05T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201005_18",
+   "init_utc": "2020-10-05T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201006_00",
+   "init_utc": "2020-10-06T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201006_06",
+   "init_utc": "2020-10-06T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201006_12",
+   "init_utc": "2020-10-06T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201006_18",
+   "init_utc": "2020-10-06T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201007_00",
+   "init_utc": "2020-10-07T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201007_06",
+   "init_utc": "2020-10-07T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201007_12",
+   "init_utc": "2020-10-07T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201007_18",
+   "init_utc": "2020-10-07T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201008_00",
+   "init_utc": "2020-10-08T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201008_06",
+   "init_utc": "2020-10-08T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201008_12",
+   "init_utc": "2020-10-08T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201008_18",
+   "init_utc": "2020-10-08T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201009_00",
+   "init_utc": "2020-10-09T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201009_06",
+   "init_utc": "2020-10-09T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201009_12",
+   "init_utc": "2020-10-09T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201009_18",
+   "init_utc": "2020-10-09T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201010_00",
+   "init_utc": "2020-10-10T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201010_06",
+   "init_utc": "2020-10-10T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201010_12",
+   "init_utc": "2020-10-10T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201010_18",
+   "init_utc": "2020-10-10T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201015_18",
+   "init_utc": "2020-10-15T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201016_00",
+   "init_utc": "2020-10-16T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201016_06",
+   "init_utc": "2020-10-16T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201016_12",
+   "init_utc": "2020-10-16T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201016_18",
+   "init_utc": "2020-10-16T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201017_00",
+   "init_utc": "2020-10-17T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201017_06",
+   "init_utc": "2020-10-17T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201017_12",
+   "init_utc": "2020-10-17T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201017_18",
+   "init_utc": "2020-10-17T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201018_00",
+   "init_utc": "2020-10-18T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201018_06",
+   "init_utc": "2020-10-18T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201018_12",
+   "init_utc": "2020-10-18T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201018_18",
+   "init_utc": "2020-10-18T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201019_00",
+   "init_utc": "2020-10-19T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201019_06",
+   "init_utc": "2020-10-19T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201019_12",
+   "init_utc": "2020-10-19T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201019_18",
+   "init_utc": "2020-10-19T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201020_00",
+   "init_utc": "2020-10-20T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201020_06",
+   "init_utc": "2020-10-20T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201020_12",
+   "init_utc": "2020-10-20T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201020_18",
+   "init_utc": "2020-10-20T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201021_00",
+   "init_utc": "2020-10-21T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201021_06",
+   "init_utc": "2020-10-21T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201021_12",
+   "init_utc": "2020-10-21T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201021_18",
+   "init_utc": "2020-10-21T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201022_00",
+   "init_utc": "2020-10-22T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201022_06",
+   "init_utc": "2020-10-22T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201022_12",
+   "init_utc": "2020-10-22T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201022_18",
+   "init_utc": "2020-10-22T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201023_00",
+   "init_utc": "2020-10-23T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201023_06",
+   "init_utc": "2020-10-23T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201023_12",
+   "init_utc": "2020-10-23T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201023_18",
+   "init_utc": "2020-10-23T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201024_00",
+   "init_utc": "2020-10-24T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201024_06",
+   "init_utc": "2020-10-24T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201024_12",
+   "init_utc": "2020-10-24T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201024_18",
+   "init_utc": "2020-10-24T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201025_00",
+   "init_utc": "2020-10-25T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201025_06",
+   "init_utc": "2020-10-25T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201025_12",
+   "init_utc": "2020-10-25T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201025_18",
+   "init_utc": "2020-10-25T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201026_00",
+   "init_utc": "2020-10-26T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201026_06",
+   "init_utc": "2020-10-26T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201026_12",
+   "init_utc": "2020-10-26T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201026_18",
+   "init_utc": "2020-10-26T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201027_00",
+   "init_utc": "2020-10-27T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201027_06",
+   "init_utc": "2020-10-27T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201027_12",
+   "init_utc": "2020-10-27T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201027_18",
+   "init_utc": "2020-10-27T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201028_00",
+   "init_utc": "2020-10-28T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201028_06",
+   "init_utc": "2020-10-28T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201028_12",
+   "init_utc": "2020-10-28T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201028_18",
+   "init_utc": "2020-10-28T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201029_00",
+   "init_utc": "2020-10-29T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201029_06",
+   "init_utc": "2020-10-29T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201029_12",
+   "init_utc": "2020-10-29T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201029_18",
+   "init_utc": "2020-10-29T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201030_00",
+   "init_utc": "2020-10-30T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201030_06",
+   "init_utc": "2020-10-30T06:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201030_12",
+   "init_utc": "2020-10-30T12:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201030_18",
+   "init_utc": "2020-10-30T18:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201031_00",
+   "init_utc": "2020-10-31T00:00:00Z",
+   "complete_forecast": true
+  },
+  {
+   "tag": "20201031_06",
+   "init_utc": "2020-10-31T06:00:00Z",
+   "complete_forecast": true
+  }
+ ],
+ "val": [
+  {
+   "tag": "20201104_06",
+   "init_utc": "2020-11-04T06:00:00Z"
+  },
+  {
+   "tag": "20201105_06",
+   "init_utc": "2020-11-05T06:00:00Z"
+  },
+  {
+   "tag": "20201105_12",
+   "init_utc": "2020-11-05T12:00:00Z"
+  },
+  {
+   "tag": "20201105_18",
+   "init_utc": "2020-11-05T18:00:00Z"
+  },
+  {
+   "tag": "20201106_00",
+   "init_utc": "2020-11-06T00:00:00Z"
+  },
+  {
+   "tag": "20201106_06",
+   "init_utc": "2020-11-06T06:00:00Z"
+  },
+  {
+   "tag": "20201106_12",
+   "init_utc": "2020-11-06T12:00:00Z"
+  },
+  {
+   "tag": "20201106_18",
+   "init_utc": "2020-11-06T18:00:00Z"
+  },
+  {
+   "tag": "20201107_00",
+   "init_utc": "2020-11-07T00:00:00Z"
+  },
+  {
+   "tag": "20201107_06",
+   "init_utc": "2020-11-07T06:00:00Z"
+  },
+  {
+   "tag": "20201107_12",
+   "init_utc": "2020-11-07T12:00:00Z"
+  },
+  {
+   "tag": "20201107_18",
+   "init_utc": "2020-11-07T18:00:00Z"
+  },
+  {
+   "tag": "20201108_00",
+   "init_utc": "2020-11-08T00:00:00Z"
+  },
+  {
+   "tag": "20201108_06",
+   "init_utc": "2020-11-08T06:00:00Z"
+  },
+  {
+   "tag": "20201108_12",
+   "init_utc": "2020-11-08T12:00:00Z"
+  },
+  {
+   "tag": "20201108_18",
+   "init_utc": "2020-11-08T18:00:00Z"
+  },
+  {
+   "tag": "20201109_00",
+   "init_utc": "2020-11-09T00:00:00Z"
+  },
+  {
+   "tag": "20201109_06",
+   "init_utc": "2020-11-09T06:00:00Z"
+  },
+  {
+   "tag": "20201109_12",
+   "init_utc": "2020-11-09T12:00:00Z"
+  },
+  {
+   "tag": "20201109_18",
+   "init_utc": "2020-11-09T18:00:00Z"
+  },
+  {
+   "tag": "20201110_00",
+   "init_utc": "2020-11-10T00:00:00Z"
+  },
+  {
+   "tag": "20201110_06",
+   "init_utc": "2020-11-10T06:00:00Z"
+  },
+  {
+   "tag": "20201110_12",
+   "init_utc": "2020-11-10T12:00:00Z"
+  },
+  {
+   "tag": "20201110_18",
+   "init_utc": "2020-11-10T18:00:00Z"
+  },
+  {
+   "tag": "20201116_06",
+   "init_utc": "2020-11-16T06:00:00Z"
+  },
+  {
+   "tag": "20201116_12",
+   "init_utc": "2020-11-16T12:00:00Z"
+  },
+  {
+   "tag": "20201116_18",
+   "init_utc": "2020-11-16T18:00:00Z"
+  },
+  {
+   "tag": "20201117_00",
+   "init_utc": "2020-11-17T00:00:00Z"
+  },
+  {
+   "tag": "20201117_06",
+   "init_utc": "2020-11-17T06:00:00Z"
+  },
+  {
+   "tag": "20201117_12",
+   "init_utc": "2020-11-17T12:00:00Z"
+  },
+  {
+   "tag": "20201117_18",
+   "init_utc": "2020-11-17T18:00:00Z"
+  },
+  {
+   "tag": "20201118_00",
+   "init_utc": "2020-11-18T00:00:00Z"
+  },
+  {
+   "tag": "20201118_06",
+   "init_utc": "2020-11-18T06:00:00Z"
+  },
+  {
+   "tag": "20201118_12",
+   "init_utc": "2020-11-18T12:00:00Z"
+  },
+  {
+   "tag": "20201118_18",
+   "init_utc": "2020-11-18T18:00:00Z"
+  },
+  {
+   "tag": "20201119_00",
+   "init_utc": "2020-11-19T00:00:00Z"
+  },
+  {
+   "tag": "20201119_06",
+   "init_utc": "2020-11-19T06:00:00Z"
+  },
+  {
+   "tag": "20201119_12",
+   "init_utc": "2020-11-19T12:00:00Z"
+  },
+  {
+   "tag": "20201119_18",
+   "init_utc": "2020-11-19T18:00:00Z"
+  },
+  {
+   "tag": "20201120_00",
+   "init_utc": "2020-11-20T00:00:00Z"
+  },
+  {
+   "tag": "20201120_06",
+   "init_utc": "2020-11-20T06:00:00Z"
+  },
+  {
+   "tag": "20201120_12",
+   "init_utc": "2020-11-20T12:00:00Z"
+  },
+  {
+   "tag": "20201120_18",
+   "init_utc": "2020-11-20T18:00:00Z"
+  },
+  {
+   "tag": "20201121_00",
+   "init_utc": "2020-11-21T00:00:00Z"
+  },
+  {
+   "tag": "20201121_06",
+   "init_utc": "2020-11-21T06:00:00Z"
+  },
+  {
+   "tag": "20201121_12",
+   "init_utc": "2020-11-21T12:00:00Z"
+  },
+  {
+   "tag": "20201121_18",
+   "init_utc": "2020-11-21T18:00:00Z"
+  },
+  {
+   "tag": "20201122_00",
+   "init_utc": "2020-11-22T00:00:00Z"
+  },
+  {
+   "tag": "20201122_06",
+   "init_utc": "2020-11-22T06:00:00Z"
+  },
+  {
+   "tag": "20201122_12",
+   "init_utc": "2020-11-22T12:00:00Z"
+  },
+  {
+   "tag": "20201122_18",
+   "init_utc": "2020-11-22T18:00:00Z"
+  },
+  {
+   "tag": "20201123_00",
+   "init_utc": "2020-11-23T00:00:00Z"
+  },
+  {
+   "tag": "20201123_06",
+   "init_utc": "2020-11-23T06:00:00Z"
+  },
+  {
+   "tag": "20201123_12",
+   "init_utc": "2020-11-23T12:00:00Z"
+  },
+  {
+   "tag": "20201123_18",
+   "init_utc": "2020-11-23T18:00:00Z"
+  },
+  {
+   "tag": "20201124_00",
+   "init_utc": "2020-11-24T00:00:00Z"
+  },
+  {
+   "tag": "20201124_06",
+   "init_utc": "2020-11-24T06:00:00Z"
+  },
+  {
+   "tag": "20201124_12",
+   "init_utc": "2020-11-24T12:00:00Z"
+  },
+  {
+   "tag": "20201124_18",
+   "init_utc": "2020-11-24T18:00:00Z"
+  },
+  {
+   "tag": "20201125_00",
+   "init_utc": "2020-11-25T00:00:00Z"
+  },
+  {
+   "tag": "20201125_06",
+   "init_utc": "2020-11-25T06:00:00Z"
+  },
+  {
+   "tag": "20201125_12",
+   "init_utc": "2020-11-25T12:00:00Z"
+  },
+  {
+   "tag": "20201125_18",
+   "init_utc": "2020-11-25T18:00:00Z"
+  },
+  {
+   "tag": "20201126_00",
+   "init_utc": "2020-11-26T00:00:00Z"
+  },
+  {
+   "tag": "20201126_06",
+   "init_utc": "2020-11-26T06:00:00Z"
+  },
+  {
+   "tag": "20201126_12",
+   "init_utc": "2020-11-26T12:00:00Z"
+  },
+  {
+   "tag": "20201126_18",
+   "init_utc": "2020-11-26T18:00:00Z"
+  },
+  {
+   "tag": "20201127_00",
+   "init_utc": "2020-11-27T00:00:00Z"
+  },
+  {
+   "tag": "20201127_06",
+   "init_utc": "2020-11-27T06:00:00Z"
+  },
+  {
+   "tag": "20201127_12",
+   "init_utc": "2020-11-27T12:00:00Z"
+  },
+  {
+   "tag": "20201127_18",
+   "init_utc": "2020-11-27T18:00:00Z"
+  },
+  {
+   "tag": "20201128_00",
+   "init_utc": "2020-11-28T00:00:00Z"
+  },
+  {
+   "tag": "20201128_06",
+   "init_utc": "2020-11-28T06:00:00Z"
+  },
+  {
+   "tag": "20201128_12",
+   "init_utc": "2020-11-28T12:00:00Z"
+  },
+  {
+   "tag": "20201128_18",
+   "init_utc": "2020-11-28T18:00:00Z"
+  },
+  {
+   "tag": "20201129_00",
+   "init_utc": "2020-11-29T00:00:00Z"
+  },
+  {
+   "tag": "20201129_06",
+   "init_utc": "2020-11-29T06:00:00Z"
+  },
+  {
+   "tag": "20201129_12",
+   "init_utc": "2020-11-29T12:00:00Z"
+  },
+  {
+   "tag": "20201129_18",
+   "init_utc": "2020-11-29T18:00:00Z"
+  },
+  {
+   "tag": "20201130_00",
+   "init_utc": "2020-11-30T00:00:00Z"
+  },
+  {
+   "tag": "20201130_06",
+   "init_utc": "2020-11-30T06:00:00Z"
+  },
+  {
+   "tag": "20201130_12",
+   "init_utc": "2020-11-30T12:00:00Z"
+  },
+  {
+   "tag": "20201130_18",
+   "init_utc": "2020-11-30T18:00:00Z"
+  }
+ ],
+ "test": [
+  {
+   "tag": "2020120106",
+   "init_utc": "2020-12-01T06:00:00Z"
+  },
+  {
+   "tag": "2020120112",
+   "init_utc": "2020-12-01T12:00:00Z"
+  },
+  {
+   "tag": "2020120118",
+   "init_utc": "2020-12-01T18:00:00Z"
+  },
+  {
+   "tag": "2020120518",
+   "init_utc": "2020-12-05T18:00:00Z"
+  },
+  {
+   "tag": "2020120600",
+   "init_utc": "2020-12-06T00:00:00Z"
+  },
+  {
+   "tag": "2020120606",
+   "init_utc": "2020-12-06T06:00:00Z"
+  },
+  {
+   "tag": "2020120612",
+   "init_utc": "2020-12-06T12:00:00Z"
+  },
+  {
+   "tag": "2020120618",
+   "init_utc": "2020-12-06T18:00:00Z"
+  },
+  {
+   "tag": "2020120700",
+   "init_utc": "2020-12-07T00:00:00Z"
+  },
+  {
+   "tag": "2020120706",
+   "init_utc": "2020-12-07T06:00:00Z"
+  },
+  {
+   "tag": "2020120712",
+   "init_utc": "2020-12-07T12:00:00Z"
+  },
+  {
+   "tag": "2020120718",
+   "init_utc": "2020-12-07T18:00:00Z"
+  },
+  {
+   "tag": "2020120800",
+   "init_utc": "2020-12-08T00:00:00Z"
+  },
+  {
+   "tag": "2020120806",
+   "init_utc": "2020-12-08T06:00:00Z"
+  },
+  {
+   "tag": "2020120812",
+   "init_utc": "2020-12-08T12:00:00Z"
+  },
+  {
+   "tag": "2020120818",
+   "init_utc": "2020-12-08T18:00:00Z"
+  },
+  {
+   "tag": "2020120900",
+   "init_utc": "2020-12-09T00:00:00Z"
+  },
+  {
+   "tag": "2020120906",
+   "init_utc": "2020-12-09T06:00:00Z"
+  },
+  {
+   "tag": "2020120912",
+   "init_utc": "2020-12-09T12:00:00Z"
+  },
+  {
+   "tag": "2020120918",
+   "init_utc": "2020-12-09T18:00:00Z"
+  },
+  {
+   "tag": "2020121000",
+   "init_utc": "2020-12-10T00:00:00Z"
+  },
+  {
+   "tag": "2020121006",
+   "init_utc": "2020-12-10T06:00:00Z"
+  },
+  {
+   "tag": "2020121012",
+   "init_utc": "2020-12-10T12:00:00Z"
+  },
+  {
+   "tag": "2020121018",
+   "init_utc": "2020-12-10T18:00:00Z"
+  },
+  {
+   "tag": "2020121100",
+   "init_utc": "2020-12-11T00:00:00Z"
+  },
+  {
+   "tag": "2020121106",
+   "init_utc": "2020-12-11T06:00:00Z"
+  },
+  {
+   "tag": "2020121112",
+   "init_utc": "2020-12-11T12:00:00Z"
+  },
+  {
+   "tag": "2020121118",
+   "init_utc": "2020-12-11T18:00:00Z"
+  },
+  {
+   "tag": "2020121200",
+   "init_utc": "2020-12-12T00:00:00Z"
+  },
+  {
+   "tag": "2020121206",
+   "init_utc": "2020-12-12T06:00:00Z"
+  },
+  {
+   "tag": "2020121212",
+   "init_utc": "2020-12-12T12:00:00Z"
+  },
+  {
+   "tag": "2020121218",
+   "init_utc": "2020-12-12T18:00:00Z"
+  },
+  {
+   "tag": "2020121300",
+   "init_utc": "2020-12-13T00:00:00Z"
+  },
+  {
+   "tag": "2020121306",
+   "init_utc": "2020-12-13T06:00:00Z"
+  },
+  {
+   "tag": "2020121312",
+   "init_utc": "2020-12-13T12:00:00Z"
+  },
+  {
+   "tag": "2020121318",
+   "init_utc": "2020-12-13T18:00:00Z"
+  },
+  {
+   "tag": "2020121400",
+   "init_utc": "2020-12-14T00:00:00Z"
+  },
+  {
+   "tag": "2020121406",
+   "init_utc": "2020-12-14T06:00:00Z"
+  },
+  {
+   "tag": "2020121412",
+   "init_utc": "2020-12-14T12:00:00Z"
+  },
+  {
+   "tag": "2020121418",
+   "init_utc": "2020-12-14T18:00:00Z"
+  },
+  {
+   "tag": "2020121500",
+   "init_utc": "2020-12-15T00:00:00Z"
+  },
+  {
+   "tag": "2020121918",
+   "init_utc": "2020-12-19T18:00:00Z"
+  },
+  {
+   "tag": "2020122100",
+   "init_utc": "2020-12-21T00:00:00Z"
+  },
+  {
+   "tag": "2020122112",
+   "init_utc": "2020-12-21T12:00:00Z"
+  },
+  {
+   "tag": "2020122200",
+   "init_utc": "2020-12-22T00:00:00Z"
+  },
+  {
+   "tag": "2020122212",
+   "init_utc": "2020-12-22T12:00:00Z"
+  },
+  {
+   "tag": "2020122300",
+   "init_utc": "2020-12-23T00:00:00Z"
+  },
+  {
+   "tag": "2020122312",
+   "init_utc": "2020-12-23T12:00:00Z"
+  },
+  {
+   "tag": "2020122400",
+   "init_utc": "2020-12-24T00:00:00Z"
+  },
+  {
+   "tag": "2020122412",
+   "init_utc": "2020-12-24T12:00:00Z"
+  },
+  {
+   "tag": "2020122500",
+   "init_utc": "2020-12-25T00:00:00Z"
+  },
+  {
+   "tag": "2020122512",
+   "init_utc": "2020-12-25T12:00:00Z"
+  },
+  {
+   "tag": "2020122600",
+   "init_utc": "2020-12-26T00:00:00Z"
+  },
+  {
+   "tag": "2020122612",
+   "init_utc": "2020-12-26T12:00:00Z"
+  },
+  {
+   "tag": "2020122700",
+   "init_utc": "2020-12-27T00:00:00Z"
+  },
+  {
+   "tag": "2020122712",
+   "init_utc": "2020-12-27T12:00:00Z"
+  },
+  {
+   "tag": "2020122800",
+   "init_utc": "2020-12-28T00:00:00Z"
+  },
+  {
+   "tag": "2020122812",
+   "init_utc": "2020-12-28T12:00:00Z"
+  },
+  {
+   "tag": "2020122900",
+   "init_utc": "2020-12-29T00:00:00Z"
+  },
+  {
+   "tag": "2020122912",
+   "init_utc": "2020-12-29T12:00:00Z"
+  }
+ ],
+ "test_candidates_excluded": [
+  {
+   "tag": "2020121906",
+   "k": 437,
+   "reasons": [
+    "history_missing:2020-12-18T12,2020-12-18T18"
+   ]
+  },
+  {
+   "tag": "2020121912",
+   "k": 438,
+   "reasons": [
+    "history_missing:2020-12-18T18"
+   ]
+  }
+ ],
+ "test_note": "2020-12 archive provides 62 candidate slots; 60 have complete 4 history frames and 12 valid leads in the Dec-2020 truth"
+}

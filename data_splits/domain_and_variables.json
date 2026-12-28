@@ -1,0 +1,85 @@
+{
+ "timezone": "UTC",
+ "time_step_hours": 6,
+ "history_frames": 4,
+ "history_hours": [
+  -18,
+  -12,
+  -6,
+  0
+ ],
+ "forecast_leads": 12,
+ "lead_hours": [
+  6,
+  12,
+  18,
+  24,
+  30,
+  36,
+  42,
+  48,
+  54,
+  60,
+  66,
+  72
+ ],
+ "upper_air_variables": [
+  "t850",
+  "u850",
+  "v850",
+  "q850",
+  "z500",
+  "z1000"
+ ],
+ "domain_sw_china": {
+  "lat_desc": [
+   40.0,
+   10.0
+  ],
+  "lon": [
+   90.0,
+   120.0
+  ],
+  "grid": [
+   121,
+   121
+  ],
+  "global_grid": [
+   721,
+   1440
+  ],
+  "resolution_deg": 0.25
+ },
+ "static_channels": [
+  "dem",
+  "10*dz_dx",
+  "10*dz_dy"
+ ],
+ "land_variables": [
+  "skt",
+  "stl1",
+  "stl3",
+  "stl4",
+  "swvl1",
+  "swvl2",
+  "swvl3",
+  "swvl4"
+ ],
+ "land_available_december_2020": [
+  "skt",
+  "stl1",
+  "swvl1",
+  "swvl2"
+ ],
+ "land_missing_december_2020": [
+  "stl3",
+  "stl4",
+  "swvl3",
+  "swvl4"
+ ],
+ "norm_files": {
+  "southwest_china": "norm_southwest_china.json (6 upper-air channels)",
+  "global_5y": "norm_five_year.json (6 upper-air channels)",
+  "rockies": "rockies_norm.json (6 upper-air channels)"
+ }
+}
