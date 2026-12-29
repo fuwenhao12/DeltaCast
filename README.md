@@ -23,7 +23,7 @@ Python 3.12 with `pip install -r requirements.txt`. System tools `curl` and the 
 ## Data and weights
 
 - `data_splits/southwest_china_split.json`: 1,024 train, 428 validation, 519 test slots.
-- `data_splits/rockies_2020_split.json`: 228 train, 82 validation, 330 test slots.
+- `data_splits/rockies_2020_split.json`: 540 train, 82 validation, 330 test slots (training period July 2019 - June 2020; the six- and nine-month training subsets used in the paper are the last 228 and 347 entries).
 - `data_splits/aifs_2020_split.json`: 251 train slots (233 with complete AIFS forecasts), 83 validation, 60 test slots.
 - `data_splits/aifs_autumn_2020_split.json`: 205 autumn 2020 training slots.
 - `data_splits/aifs_january_2021_test.json`: 124 test slots for January 2021.
@@ -32,6 +32,7 @@ Python 3.12 with `pip install -r requirements.txt`. System tools `curl` and the 
 - `data_splits/norm_southwest_china.json`: southwest China training-slot normalization statistics.
 - `data_splits/norm_rockies.json`: Rocky Mountains normalization statistics.
 - `data_splits/domain_and_variables.json`: variable, window, and domain definitions.
+- `figures/data/eval_rockies.json`: twelve-month Rocky Mountains evaluation results (540/82/330) used for the Rocky Mountains curve of Figure 2. The figure scripts read their inputs from `/data/deltacast/figure_data/`; copy this file there before running `figures/fig2_scaling_and_transfer.py`.
 - Pangu-Weather ONNX weights: `/data/models/pangu/pangu_weather_6.onnx`.
 - AIFS-Single v1.0 weights: `/data/models/aifs/aifs-single-mse-1.0.ckpt`; `pipeline/aifs_reference.py` wraps inference with `anemoi-inference`.
 - Initialization-time profiles for 2021-2024 are stored in `/data/deltacast/profiles_2021_2024/`.
@@ -106,6 +107,8 @@ python eval/eval_aifs_january.py
 ```
 
 ### Rocky Mountains
+
+`data_splits/rockies_2020_split.json` holds the twelve-month training split (540 slots, July 2019 - June 2020) used for the paper's Rocky Mountains results. The scripts below build the 2020 portion of the source fields; the July-December 2019 training slots come from the same extraction with an earlier start date.
 
 ```bash
 python pipeline/download_rockies_2020.py --out /data/deltacast/rockies_init_2020

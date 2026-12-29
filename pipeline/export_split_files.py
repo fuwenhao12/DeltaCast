@@ -77,8 +77,8 @@ def selftest(split_dir):
         assert len(ya) == 124, len(ya)
         assert all((set(r) == {'tag', 'init_iso', 'prev_iso'} for r in ya))
         rs = _read_json(os.path.join(tmp, 'rockies_splits.json'))
-        assert len(rs['train']) == 228 and len(rs['val']) == 82 and (len(rs['test']) == 330), (len(rs['train']), len(rs['val']), len(rs['test']))
-        print('selftest PASS: slots_train=1024 slots_val=428 slots_test=519 slots_january_2021=124 rockies=228/82/330')
+        assert len(rs['train']) == 540 and len(rs['val']) == 82 and (len(rs['test']) == 330), (len(rs['train']), len(rs['val']), len(rs['test']))
+        print('selftest PASS: slots_train=1024 slots_val=428 slots_test=519 slots_january_2021=124 rockies=540/82/330')
 
 def main():
     ap = argparse.ArgumentParser(description='Export runtime slot files from data_splits.')
